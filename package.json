@@ -1,0 +1,15 @@
+{
+  "name": "universal-erp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A simplified ERP that runs entirely in the browser. Capability-based access control with field masking, supplier-document automation, and double-entry posting.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node scripts/test.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "check": "node scripts/test.mjs && node scripts/smoke.mjs"
+  }
+}

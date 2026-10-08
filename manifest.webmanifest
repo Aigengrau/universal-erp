@@ -1,0 +1,19 @@
+{
+  "name": "Universal ERP — demo",
+  "short_name": "Universal ERP",
+  "description": "A simplified ERP that runs entirely in the browser. Capability-based access control, field masking, and supplier-document automation.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1b2733",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
